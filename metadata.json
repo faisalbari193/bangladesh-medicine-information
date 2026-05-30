@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh Medicine Information",
+  "description": "A modern and complete responsive web application to search, browse, and view details, dosage, side effects, and pricing of medicines in Bangladesh, powered by accurate generic mapping and intelligent AI search augmentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
